@@ -46,7 +46,7 @@ const Header: FC<typeForHeader> = ({ userResponse }) => {
     <header
       className="header-container bg-custom-gradient-header"
     >
-      <div className="header-container-items">
+      <div className="header-container-items z-50">
         <h1 className="leading-[1.6] font-inter">
           <span className="font-[300] 
                 max-[800px] text-[21px] sm:text-[21px] md:text-[36px] lg:text-[30px] block text-left">

@@ -8,6 +8,6 @@ export default defineConfig({
   plugins: [react(), tailwindcss(), tsconfigPaths()],
   server: {
     host: "10.8.20.33",
-    port: 2011, // change with port
+    port: 2010, // change with port
   },
 });
